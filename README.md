@@ -1,6 +1,6 @@
 # Patient Management
 
-A  Spring Boot application to manage patient records with full CRUD functionality and Docker support , I have used Kafka and grpc to handle the requests between different microservices
+A  Spring Boot application to manage patient records with full CRUD functionality and Docker support , I have used Kafka and grpc to handle the requests between different Microservices
 
 ---
 
